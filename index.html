@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homage Essentials | Clean Living Starts Here</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            HOMAGE <span>ESSENTIALS</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#products">Shop</a></li>
+            <li><a href="#refill">Refill Station</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="cart-icon" id="cart-toggle">
+            <i class="fas fa-shopping-bag"></i>
+            <span class="cart-count" id="cart-count">0</span>
+        </div>
+    </nav>
+
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart" id="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <p class="empty-cart-msg">Your cart is beautifully empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-amount">KES 0</span>
+            </div>
+            
+            <div class="mpesa-section">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/M-PESA_LOGO-01.svg/512px-M-PESA_LOGO-01.svg.png" alt="M-Pesa" class="mpesa-logo">
+                <p>Pay instantly via M-Pesa</p>
+                <input type="text" id="mpesa-number" placeholder="Enter phone (e.g. 07XX XXX XXX)">
+                <button class="btn btn-primary w-100 mpesa-btn" id="pay-btn">Pay Now</button>
+            </div>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <section class="hero fade-in">
+        <div class="hero-content glass-panel">
+            <h1>Clean Living Starts Here.</h1>
+            <p>Premium cleaning products designed to deliver powerful results while promoting sustainable living.</p>
+            <a href="#products" class="btn btn-primary">Explore The Collection</a>
+        </div>
+    </section>
+
+    <section id="about" class="section-padding bg-champagne fade-in">
+        <div class="container layout-split">
+            <div class="text-content">
+                <h2 class="section-title">About Us</h2>
+                <p>Homage Essentials is a supplier of premium cleaning products designed for both household and commercial use. Our business is built on the idea that cleanliness, hygiene, and sustainability can coexist.</p>
+                <p>We provide a diverse range of cleaning products while promoting responsible consumption through our refill station, helping reduce single-use plastic waste and encourage environmentally friendly practices.</p>
+            </div>
+            <div class="image-content">
+                <div class="brand-accent-box"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="section-padding bg-white fade-in">
+        <div class="container">
+            <h2 class="section-title text-center">The Essentials Catalog</h2>
+            <div class="product-grid">
+                
+                <div class="product-card">
+                    <div class="product-img-placeholder"><i class="fas fa-jug-detergent"></i></div>
+                    <div class="product-info">
+                        <h3>Machine Wash Laundry Gel</h3>
+                        <p>Concentrated gel detergent for automatic machines.</p>
+                        <select class="volume-selector" id="vol-1">
+                            <option value="4500" data-size="20L">20L - KES 4,500</option>
+                            <option value="1700" data-size="5L">5L - KES 1,700</option>
+                            <option value="700" data-size="2L">2L - KES 700</option>
+                        </select>
+                        <button class="btn btn-secondary add-to-cart" data-id="vol-1" data-name="Machine Wash Laundry Gel">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img-placeholder"><i class="fas fa-box"></i></div>
+                    <div class="product-info">
+                        <h3>Oxy-Laundry Powder</h3>
+                        <p>Powerful detergent with integrated bleaching support.</p>
+                        <select class="volume-selector" id="vol-2">
+                            <option value="8850" data-size="20KG">20KG - KES 8,850</option>
+                            <option value="2400" data-size="5KG">5KG - KES 2,400</option>
+                            <option value="550" data-size="1KG">1KG - KES 550</option>
+                            <option value="300" data-size="500G">500G - KES 300</option>
+                        </select>
+                        <button class="btn btn-secondary add-to-cart" data-id="vol-2" data-name="Oxy-Laundry Powder">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img-placeholder"><i class="fas fa-water"></i></div>
+                    <div class="product-info">
+                        <h3>Hard Water Detergent</h3>
+                        <p>Specially suited for mineral-rich water environments.</p>
+                        <select class="volume-selector" id="vol-3">
+                            <option value="8500" data-size="20KG">20KG - KES 8,500</option>
+                            <option value="1850" data-size="5KG">5KG - KES 1,850</option>
+                            <option value="550" data-size="1KG">1KG - KES 550</option>
+                            <option value="300" data-size="500G">500G - KES 300</option>
+                        </select>
+                        <button class="btn btn-secondary add-to-cart" data-id="vol-3" data-name="Hard Water Detergent">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img-placeholder"><i class="fas fa-pump-soap"></i></div>
+                    <div class="product-info">
+                        <h3>Hand Wash Cream</h3>
+                        <p>Nourishing personal care for everyday hygiene.</p>
+                        <select class="volume-selector" id="vol-4">
+                            <option value="1200" data-size="5L">5L - KES 1,200</option>
+                            <option value="350" data-size="500ML">500ML - KES 350</option>
+                        </select>
+                        <button class="btn btn-secondary add-to-cart" data-id="vol-4" data-name="Hand Wash Cream">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img-placeholder"><i class="fas fa-shower"></i></div>
+                    <div class="product-info">
+                        <h3>Shower Gel</h3>
+                        <p>Refreshing body wash for daily luxury.</p>
+                        <select class="volume-selector" id="vol-5">
+                            <option value="1500" data-size="5L">5L - KES 1,500</option>
+                            <option value="400" data-size="500ML">500ML - KES 400</option>
+                        </select>
+                        <button class="btn btn-secondary add-to-cart" data-id="vol-5" data-name="Shower Gel">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img-placeholder"><i class="fas fa-spray-can"></i></div>
+                    <div class="product-info">
+                        <h3>Multi-Purpose Cleaner</h3>
+                        <p>Versatile surface care for everyday home cleaning.</p>
+                        <select class="volume-selector" id="vol-6">
+                            <option value="3800" data-size="20L">20L - KES 3,800</option>
+                            <option value="1100" data-size="5L">5L - KES 1,100</option>
+                            <option value="300" data-size="1L">1L - KES 300</option>
+                        </select>
+                        <button class="btn btn-secondary add-to-cart" data-id="vol-6" data-name="Multi-Purpose Cleaner">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img-placeholder"><i class="fas fa-toilet"></i></div>
+                    <div class="product-info">
+                        <h3>Toilet Cleaner</h3>
+                        <p>Heavy-duty sanitization and stain removal.</p>
+                        <select class="volume-selector" id="vol-7">
+                            <option value="1200" data-size="5L">5L - KES 1,200</option>
+                            <option value="350" data-size="1L">1L - KES 350</option>
+                        </select>
+                        <button class="btn btn-secondary add-to-cart" data-id="vol-7" data-name="Toilet Cleaner">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img-placeholder"><i class="fas fa-shield-virus"></i></div>
+                    <div class="product-info">
+                        <h3>Hospital-Grade Disinfectant</h3>
+                        <p>Maximum protection for surfaces and floors.</p>
+                        <select class="volume-selector" id="vol-8">
+                            <option value="4200" data-size="20L">20L - KES 4,200</option>
+                            <option value="1300" data-size="5L">5L - KES 1,300</option>
+                            <option value="400" data-size="1L">1L - KES 400</option>
+                        </select>
+                        <button class="btn btn-secondary add-to-cart" data-id="vol-8" data-name="Disinfectant">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img-placeholder"><i class="fas fa-shirt"></i></div>
+                    <div class="product-info">
+                        <h3>Bleach Booster</h3>
+                        <p>Advanced fabric care for stain removal and brightening.</p>
+                        <select class="volume-selector" id="vol-9">
+                            <option value="1800" data-size="5L">5L - KES 1,800</option>
+                            <option value="450" data-size="1L">1L - KES 450</option>
+                        </select>
+                        <button class="btn btn-secondary add-to-cart" data-id="vol-9" data-name="Bleach Booster">Add to Cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-padding bg-navy text-champagne fade-in">
+        <div class="container form-container">
+            <div class="contact-info">
+                <h2 class="section-title text-gold">Get in Touch</h2>
+                <p>Have questions about professional bulk orders or our sustainability initiatives?</p>
+                <div class="contact-details">
+                    <p><i class="fas fa-phone"></i> 0746775951</p>
+                    <p><i class="fas fa-envelope"></i> homageessentials6@gmail.com</p>
+                    <p><i class="fab fa-instagram"></i> @homage_essentials</p>
+                </div>
+            </div>
+            
+            <form action="https://formspree.io/f/xwvjwzpe" method="POST" class="contact-form">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn btn-primary w-100">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
